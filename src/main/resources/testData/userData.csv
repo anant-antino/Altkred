@@ -1,0 +1,4 @@
+workEmail,entityType,entityId,mobileNumber,isRegistered
+user1@test.com,PAN,U12345MH2020PTC00001,9876543210,YES
+user2@test.com,PAN,27ABCDE1234A1Z1,9876543211,NO
+user3@test.com,PAN,U12345MH2020PTC00003,9876543212,YES

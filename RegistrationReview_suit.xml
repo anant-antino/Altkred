@@ -1,0 +1,15 @@
+
+
+<suite name="AltKred - Continue Registration Suite" parallel="tests" thread-count="2">
+    <!-- Attach Extent Report Listener -->
+  <listeners>
+    <listener class-name="com.altkred.listeners.ExtentTestListener"/>
+  </listeners>
+  
+  <test name="Bank details flow Test">
+    <parameter name="browser" value="firefox"/>
+    <classes>
+      <class name="com.altkred.tests.RegistrationReviewTest"/>
+    </classes>
+  </test>
+</suite>

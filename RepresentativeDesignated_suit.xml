@@ -1,0 +1,16 @@
+
+<suite name="AltKred - Continue Registration Suite" parallel="classes">
+
+    <listeners>
+        <listener class-name="com.altkred.listeners.ExtentTestListener" />
+    </listeners>
+
+    <test name="Designated Authorities Test flow Test">
+        <parameter name="browser" value="firefox" />
+        <classes>
+            <class name="com.altkred.tests.CompleteDesignatedFlowTest" />
+
+        </classes>
+    </test>
+
+</suite>

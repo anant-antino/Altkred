@@ -1,0 +1,15 @@
+
+<suite name="AltKred - Continue Registration Suite"  thread-count="2">
+    <!-- Attach Extent Report Listener -->
+  <listeners>
+    <listener class-name="com.altkred.listeners.ExtentTestListener"/>
+  </listeners>
+  
+  <test name="Continue Registration Test">
+    <parameter name="browser" value="firefox"/>
+    <classes>
+      <class name="com.altkred.tests.EntityAddressTest"/>
+       
+    </classes>
+  </test>
+</suite>
