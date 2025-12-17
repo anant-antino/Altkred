@@ -1,0 +1,13 @@
+<suite name="AltKred - RM review flow" parallel="tests" thread-count="2">
+    <!-- Attach Extent Report Listener -->
+  <listeners>
+    <listener class-name="com.altkred.listeners.ExtentTestListener"/>
+  </listeners>
+  
+  <test name="RM Review flow Test">
+    <parameter name="browser" value="firefox"/>
+    <classes>
+      <class name="com.altkred.tests.ApplicationDetailsTest"/>
+    </classes>
+  </test>
+</suite>

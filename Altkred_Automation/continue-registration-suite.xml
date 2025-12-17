@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="AltKred - Continue Registration Suite" parallel="tests" thread-count="2">
+  <test name="Continue Registration Test">
+    <parameter name="browser" value="firefox"/>
+    <classes>
+      <class name="com.altkred.tests.ContinueRegistrationTest"/>
+    </classes>
+  </test>
+</suite>
