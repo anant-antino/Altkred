@@ -1,0 +1,15 @@
+<suite name="AltKred Suite" parallel="false" preserve-order="true">
+
+	<listeners>
+		<listener class-name="com.altkred.listeners.ExtentTestListener" />
+	</listeners>
+	
+	<test name="Chrome Registration and Forgot Password">
+		<parameter name="browser" value="firefox" />
+		<classes>
+			
+			<class name="com.altkred.tests.RegistrationTest" />
+			
+		</classes>
+	</test>
+</suite>

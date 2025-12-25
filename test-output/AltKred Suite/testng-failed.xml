@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [AltKred Suite]">
+  <listeners>
+    <listener class-name="com.altkred.listeners.ExtentTestListener"/>
+  </listeners>
+  <test thread-count="5" name="Chrome Registration and Forgot Password(failed)">
+    <parameter name="browser" value="firefox"/>
+    <classes>
+      <class name="com.altkred.tests.RegistrationTest">
+        <methods>
+          <include name="verifyRegistrationFlow"/>
+          <include name="beforeSuite"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.altkred.tests.RegistrationTest -->
+    </classes>
+  </test> <!-- Chrome Registration and Forgot Password(failed) -->
+</suite> <!-- Failed suite [AltKred Suite] -->

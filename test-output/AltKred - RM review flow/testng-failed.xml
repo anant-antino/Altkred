@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Failed suite [AltKred - RM review flow]">
+  <listeners>
+    <listener class-name="com.altkred.listeners.ExtentTestListener"/>
+  </listeners>
+  <test thread-count="2" parallel="tests" name="RM Review flow Test(failed)">
+    <parameter name="browser" value="firefox"/>
+    <classes>
+      <class name="rm_review_test.KYCDocumentsTest">
+        <methods>
+          <include name="verifyDownloadDoesNotStartForInvalidDocuments"/>
+          <include name="beforeSuite"/>
+          <include name="loginToDashboard"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- rm_review_test.KYCDocumentsTest -->
+    </classes>
+  </test> <!-- RM Review flow Test(failed) -->
+</suite> <!-- Failed suite [AltKred - RM review flow] -->
